@@ -1,0 +1,48 @@
+{
+  "employees": [
+    {
+      "id": 1,
+      "full_name": "Administrador",
+      "pin": "0000",
+      "role": "admin",
+      "is_active": true
+    },
+    {
+      "id": 2,
+      "full_name": "Sol Escobar",
+      "pin": "1111",
+      "role": "employee",
+      "is_active": true
+    },
+    {
+      "id": 3,
+      "full_name": "Stephanie",
+      "pin": "2222",
+      "role": "employee",
+      "is_active": true
+    },
+    {
+      "id": 4,
+      "full_name": "Carlos Ignacio Ruiz",
+      "pin": "4824",
+      "role": "employee",
+      "is_active": true
+    }
+  ],
+  "shifts": [
+    {
+      "id": 1,
+      "employee_id": 1,
+      "full_name": "Administrador",
+      "start_ts": "2025-11-25T19:44:17",
+      "end_ts": "2025-11-25T19:44:27"
+    },
+    {
+      "id": 2,
+      "employee_id": 4,
+      "full_name": "Carlos Ignacio Ruiz",
+      "start_ts": "2025-11-25T19:45:11",
+      "end_ts": "2025-11-26T18:49:52"
+    }
+  ]
+}
